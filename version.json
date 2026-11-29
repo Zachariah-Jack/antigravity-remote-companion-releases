@@ -7,11 +7,11 @@
     "notes": "v2.5.1: Auto-dismiss keyboard when opening/closing the slide-out menu drawer or tapping Voice + all v2.5.0 native experience features"
   },
   "windows_bridge": {
-    "version": "2.5.6",
+    "version": "2.5.7",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.6.zip",
-    "sha256": "77396ef4bae17e3addb2a263b84d3bd4f90e1f7416465cb10a6aa1a6dabc3de1",
-    "notes": "Added /api/desktop/open-url (smart existing Edge/Chrome tab reuse + browser window bounds & monitor lookup for Work Desktop auto-zoom) and zero-log /api/desktop/type-secret private password keystroke entry.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.6/windows-bridge-v2.5.6.zip"
+    "installer_asset": "windows-bridge-v2.5.7.zip",
+    "sha256": "76c10f38db77b37ca64c5a0ea13310ee34e7f563c18453a57c200d339784aa2c",
+    "notes": "Upgraded /api/desktop/open-url to activate off-screen and sleeping Edge/Chrome vertical tabs directly via Windows UI Automation select() with smart domain/app-title matching and tab-group suffix stripping.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.7/windows-bridge-v2.5.7.zip"
   }
 }
