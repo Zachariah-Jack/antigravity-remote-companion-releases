@@ -7,11 +7,11 @@
     "notes": "v2.5.1: Auto-dismiss keyboard when opening/closing the slide-out menu drawer or tapping Voice + all v2.5.0 native experience features"
   },
   "windows_bridge": {
-    "version": "2.5.11",
+    "version": "2.5.12",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.11.zip",
-    "sha256": "5d9072153f4539791f9d80ff9938f053a9005cee91e8b5f9193053122f1dbcd0",
-    "notes": "Use authoritative Win32 OpenInputDesktop (UOI_NAME == Default) instead of GDI BitBlt for lock-screen detection so sleeping monitors never falsely trigger the PIN unlock screen.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.11/windows-bridge-v2.5.11.zip"
+    "installer_asset": "windows-bridge-v2.5.12.zip",
+    "sha256": "26cf9ee4d7c52580e0ff3b8030d0d21a2c02f8bc9e20d8287aacf27c41447258",
+    "notes": "Engage Silent Office Mode BEFORE clicking Start Voice (eliminates one-way silent responses), smooth 20ms WASAPI loopback streaming, and throttle Whisper captions so live Voice audio never stutters.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.12/windows-bridge-v2.5.12.zip"
   }
 }
