@@ -7,11 +7,11 @@
     "notes": "v2.5.1: Auto-dismiss keyboard when opening/closing the slide-out menu drawer or tapping Voice + all v2.5.0 native experience features"
   },
   "windows_bridge": {
-    "version": "2.5.9",
+    "version": "2.5.10",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.9.zip",
-    "sha256": "10a6d4c9f4a7b57b9e5d90ac873af8aff1097f823561c1b4533eb3cc02b1e2b1",
-    "notes": "Add localhost-only Chrome DevTools Protocol (CDP) background controller for switching threads, sending messages, and starting/stopping Voice mode without stealing focus or moving the mouse cursor (automatic UIA fallback).",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.9/windows-bridge-v2.5.9.zip"
+    "installer_asset": "windows-bridge-v2.5.10.zip",
+    "sha256": "3e26b27c14569453d02878f44cd709f5477cb22c103940c6f3c51d6588326f33",
+    "notes": "CDP exact UUID (data-cascade-id) thread switching, fix End Voice detection so Cancel (Ctrl+D) never false-matches, and allow background CDP text sends even when PC screen is locked.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.10/windows-bridge-v2.5.10.zip"
   }
 }
