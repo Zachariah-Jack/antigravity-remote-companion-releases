@@ -7,11 +7,11 @@
     "notes": "v2.5.1: Auto-dismiss keyboard when opening/closing the slide-out menu drawer or tapping Voice + all v2.5.0 native experience features"
   },
   "windows_bridge": {
-    "version": "2.5.13",
+    "version": "2.5.14",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.13.zip",
-    "sha256": "e14be7967f418f71a1ef4bde00e16a1570a72e8d93e9e8ee53cfd9dae0e034d6",
-    "notes": "4:1 C-speed IMA-ADPCM full-duplex voice compression (64kbps), silence-frame skipping, local Whisper disabled during live audio (eliminates CPU/GIL stalls), and single serialized WebSocket sender.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.13/windows-bridge-v2.5.13.zip"
+    "installer_asset": "windows-bridge-v2.5.14.zip",
+    "sha256": "b72bf4c4ef83f1e67f5c8664cd286507fd0c81ce06472ac9f02688b9814608e1",
+    "notes": "Fix AI mid-sentence echo-barge-in restart loop (1.25s echo-guard window + true digital silence ducking + 2-frame barge-in threshold), stream continuous 64kbps ADPCM without silence-skipping underruns, and smooth 40ms VB-Cable mic stream.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.14/windows-bridge-v2.5.14.zip"
   }
 }
