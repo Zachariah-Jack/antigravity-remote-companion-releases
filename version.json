@@ -7,11 +7,11 @@
     "notes": "v2.5.1: Auto-dismiss keyboard when opening/closing the slide-out menu drawer or tapping Voice + all v2.5.0 native experience features"
   },
   "windows_bridge": {
-    "version": "2.5.14",
+    "version": "2.5.15",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.14.zip",
-    "sha256": "b72bf4c4ef83f1e67f5c8664cd286507fd0c81ce06472ac9f02688b9814608e1",
-    "notes": "Fix AI mid-sentence echo-barge-in restart loop (1.25s echo-guard window + true digital silence ducking + 2-frame barge-in threshold), stream continuous 64kbps ADPCM without silence-skipping underruns, and smooth 40ms VB-Cable mic stream.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.14/windows-bridge-v2.5.14.zip"
+    "installer_asset": "windows-bridge-v2.5.15.zip",
+    "sha256": "b773b249821f0ed5365f030a6ac3cf7a295f258f4022aad5c8c469b3cac16884",
+    "notes": "Fix /grill-me ask_question clearing, add CDP-first multi-question & action clicking, add DOM dispatch fallback + focus emulation for minimized/occluded windows, and allow minimized Antigravity HWND detection.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.15/windows-bridge-v2.5.15.zip"
   }
 }
