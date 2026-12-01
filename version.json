@@ -1,17 +1,17 @@
 {
   "app_name": "Remote Companion for Antigravity",
   "android": {
-    "version_code": 26,
-    "version_name": "2.5.1",
+    "version_code": 37,
+    "version_name": "2.5.12",
     "channel": "google-play",
-    "notes": "v2.5.1: Auto-dismiss keyboard when opening/closing the slide-out menu drawer or tapping Voice + all v2.5.0 native experience features"
+    "notes": "v2.5.12: Drawer back-gesture fix, crisp Light Mode count badge contrast, multi-question & multi-select /grill-me popups with instant dismiss, and background CDP support even when Antigravity is minimized or covered."
   },
   "windows_bridge": {
-    "version": "2.5.15",
+    "version": "2.5.16",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.15.zip",
-    "sha256": "b773b249821f0ed5365f030a6ac3cf7a295f258f4022aad5c8c469b3cac16884",
-    "notes": "Fix /grill-me ask_question clearing, add CDP-first multi-question & action clicking, add DOM dispatch fallback + focus emulation for minimized/occluded windows, and allow minimized Antigravity HWND detection.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.15/windows-bridge-v2.5.15.zip"
+    "installer_asset": "windows-bridge-v2.5.16.zip",
+    "sha256": "ef4626820ea2bcbb3741e8b981e326c7160b7eeb30041c08529b04cb37e03bc0",
+    "notes": "Add mtime/size transcript cache for 2x-65x faster /api/threads polling + v2.5.12 Android metadata, CDP-first multi-question /grill-me actions, and occluded/minimized background CDP fallback.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.16/windows-bridge-v2.5.16.zip"
   }
 }
