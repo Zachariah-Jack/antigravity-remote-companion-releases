@@ -1,17 +1,17 @@
 {
   "app_name": "Remote Companion for Antigravity",
   "android": {
-    "version_code": 37,
-    "version_name": "2.5.12",
+    "version_code": 38,
+    "version_name": "2.5.13",
     "channel": "google-play",
-    "notes": "v2.5.12: Drawer back-gesture fix, crisp Light Mode count badge contrast, multi-question & multi-select /grill-me popups with instant dismiss, and background CDP support even when Antigravity is minimized or covered."
+    "notes": "v2.5.13: Auto-Tailscale VPN keep-alive & recovery on phone + PC, self-healing message retry with zero lost drafts, pull-to-refresh inside Left Side Menu, and 9-theme visual Theme Gallery right in the drawer."
   },
   "windows_bridge": {
-    "version": "2.5.16",
+    "version": "2.5.17",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.5.16.zip",
-    "sha256": "ef4626820ea2bcbb3741e8b981e326c7160b7eeb30041c08529b04cb37e03bc0",
-    "notes": "Add mtime/size transcript cache for 2x-65x faster /api/threads polling + v2.5.12 Android metadata, CDP-first multi-question /grill-me actions, and occluded/minimized background CDP fallback.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.16/windows-bridge-v2.5.16.zip"
+    "installer_asset": "windows-bridge-v2.5.17.zip",
+    "sha256": "37170220b6c9d6e7f31435d37d3b94fd6a0f4a755ad98d7fd22421c6fab89bb3",
+    "notes": "Add 45s PC Tailscale + Serve watchdog, POST /api/reconnect endpoint, and fix cross-project CDP thread switching.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.5.17/windows-bridge-v2.5.17.zip"
   }
 }
