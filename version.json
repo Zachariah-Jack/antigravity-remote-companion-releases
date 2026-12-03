@@ -1,10 +1,10 @@
 {
   "app_name": "Remote Companion for Antigravity",
   "android": {
-    "version_code": 39,
-    "version_name": "2.6.0",
+    "version_code": 40,
+    "version_name": "2.7.0",
     "channel": "google-play",
-    "notes": "v2.6.0: Interactive Canvas & Rich Markdown (tables, alerts, interactive checklists, Mermaid & HTML widgets, fullscreen Reader + TOC), unified Reply/Explain/Copy/Select All menu + high-contrast selection + polling freeze, Mission Control pill, real-time fuzzy thread search, exact-thread smart notifications + Direct Reply, Markdown Scratchpad, in-thread search & bookmarks, font size toggle, and offline auto-send outbox."
+    "notes": "v2.7.0: Complete Flagship UI Redesign — clean single-row breathing header with subtle 2dp quota hairline, full-width borderless editorial AI responses, sleek uncluttered user bubbles with 1-tap action reveal, spacious floating-pill composer with unified monochrome vector icons, and sleek Thread Menu & Attach/Tools sheets."
   },
   "windows_bridge": {
     "version": "2.6.0",
