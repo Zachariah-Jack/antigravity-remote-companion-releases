@@ -1,17 +1,17 @@
 {
   "app_name": "Remote Companion for Antigravity",
   "android": {
-    "version_code": 42,
-    "version_name": "2.7.2",
+    "version_code": 46,
+    "version_name": "2.7.6",
     "channel": "google-play",
-    "notes": "v2.7.2: Fixed multi-question scrolling in ask_question / grill-me cards (stopped live polling from resetting scroll position, enabled touch-locked smooth scrolling for all question lists, and added a 1-tap Full-Screen Expand question sheet)."
+    "notes": "v2.7.6: Desktop-matching Pinned section & tab in side menu (syncs all Desktop pinned threads), clear Folder vs Chat header eyebrow with zero subtitle truncation, fixed stale activity checklists carrying over between turns, fixed cut-off voice replies & continuation stitching, and sleeker compact Live Voice bottom stack."
   },
   "windows_bridge": {
-    "version": "2.6.0",
+    "version": "2.7.6",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.6.0.zip",
-    "sha256": "a1cb5589c307e1a9c762d83118b8c77ac4708b41ab3582f40b6f3657c7a9ebb7",
-    "notes": "Bridge v2.6.0: Extract Generative UI <agent-embed> widgets safely, add Mission Control focus/waiting metadata to /api/threads, expand /api/artifact limit for HTML/MD canvases, and harden async thread listing.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.6.0/windows-bridge-v2.6.0.zip"
+    "installer_asset": "windows-bridge-v2.7.6.zip",
+    "sha256": "eb45630e721e3b752b9138299d16d8f1ff201533355087ea09d05db0b28a6c44",
+    "notes": "Bridge v2.7.6: Reset live focus/steps on every new user turn and clear stale activity checklists/tools when idle; replace truncated voice stubs with full text and stitch cut-off voice lead-ins cleanly.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.7.6/windows-bridge-v2.7.6.zip"
   }
 }
