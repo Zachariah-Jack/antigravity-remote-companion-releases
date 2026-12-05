@@ -1,10 +1,10 @@
 {
   "app_name": "Remote Companion for Antigravity",
   "android": {
-    "version_code": 41,
-    "version_name": "2.7.1",
+    "version_code": 42,
+    "version_name": "2.7.2",
     "channel": "google-play",
-    "notes": "v2.7.1: Added Studio Pulse dogfooding (prompt-guided crash reports, draggable right-edge FEEDBACK drawer, screenshot capture, and movable floating live voice walkthrough overlay) and registered in App Deck for 1-tap Direct APK updates."
+    "notes": "v2.7.2: Fixed multi-question scrolling in ask_question / grill-me cards (stopped live polling from resetting scroll position, enabled touch-locked smooth scrolling for all question lists, and added a 1-tap Full-Screen Expand question sheet)."
   },
   "windows_bridge": {
     "version": "2.6.0",
