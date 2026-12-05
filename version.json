@@ -1,10 +1,10 @@
 {
   "app_name": "Remote Companion for Antigravity",
   "android": {
-    "version_code": 40,
-    "version_name": "2.7.0",
+    "version_code": 41,
+    "version_name": "2.7.1",
     "channel": "google-play",
-    "notes": "v2.7.0: Complete Flagship UI Redesign — clean single-row breathing header with subtle 2dp quota hairline, full-width borderless editorial AI responses, sleek uncluttered user bubbles with 1-tap action reveal, spacious floating-pill composer with unified monochrome vector icons, and sleek Thread Menu & Attach/Tools sheets."
+    "notes": "v2.7.1: Added Studio Pulse dogfooding (prompt-guided crash reports, draggable right-edge FEEDBACK drawer, screenshot capture, and movable floating live voice walkthrough overlay) and registered in App Deck for 1-tap Direct APK updates."
   },
   "windows_bridge": {
     "version": "2.6.0",
