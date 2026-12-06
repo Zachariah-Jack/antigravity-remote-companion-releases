@@ -7,11 +7,11 @@
     "notes": "v2.7.6: Desktop-matching Pinned section & tab in side menu (syncs all Desktop pinned threads), clear Folder vs Chat header eyebrow with zero subtitle truncation, fixed stale activity checklists carrying over between turns, fixed cut-off voice replies & continuation stitching, and sleeker compact Live Voice bottom stack."
   },
   "windows_bridge": {
-    "version": "2.7.6",
+    "version": "2.7.7",
     "min_android_version_code": 18,
-    "installer_asset": "windows-bridge-v2.7.6.zip",
-    "sha256": "eb45630e721e3b752b9138299d16d8f1ff201533355087ea09d05db0b28a6c44",
-    "notes": "Bridge v2.7.6: Reset live focus/steps on every new user turn and clear stale activity checklists/tools when idle; replace truncated voice stubs with full text and stitch cut-off voice lead-ins cleanly.",
-    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.7.6/windows-bridge-v2.7.6.zip"
+    "installer_asset": "windows-bridge-v2.7.7.zip",
+    "sha256": "c2a5854f6646e61dd5e3b6dad3ed91cb1769b3426b574656ff3ee937a9d11289",
+    "notes": "Bridge v2.7.7 (Self-Healing Reliability Engine): Zero-config auto-discovery from ~/.gemini/antigravity/daemon/hub_*.json, 30s active keepalive & auto-wake watchdog, /api/health & /api/wake-antigravity endpoints, graceful SQLite read-only fallback during LS restarts, 5MB log rotation, and silent 2-minute Windows Scheduled Task supervisor.",
+    "download_url": "https://github.com/Zachariah-Jack/antigravity-remote-companion-releases/releases/download/bridge-v2.7.7/windows-bridge-v2.7.7.zip"
   }
 }
